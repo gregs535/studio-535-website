@@ -1,11 +1,4 @@
-https://gregs535.github.io/studio-535-website/
-https://gregs535.github.io/studio-535-website/shop
-https://gregs535.github.io/studio-535-website/blog/
-https://gregs535.github.io/studio-535-website/blog/ai-etsy-listings
-https://gregs535.github.io/studio-535-website/blog/ai-photography-makers
-https://gregs535.github.io/studio-535-website/blog/automate-your-maker-shop
-https://gregs535.github.io/studio-535-website/blog/small-business-automation
-https://gregs535.github.io/studio-535-website/blog/notion-os-for-makers
-https://gregs535.github.io/studio-535-website/contact
-https://gregs535.github.io/studio-535-website/portfolio
-https://gregs535.github.io/studio-535-website/services
+User-agent: *
+Allow: /
+
+Sitemap: https://gregs535.github.io/studio-535-website/sitemap.xml
